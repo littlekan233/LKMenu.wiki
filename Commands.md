@@ -8,7 +8,7 @@ Aliases:
 
 Description: Open a menu.
 
-Usage: `/openmenu <[menu](Create_a_menu)>`
+Usage: `/openmenu <`[menu](Create_a_menu)`>`
 
 Examples:
 * `/openmenu myfirstmenu`
@@ -21,7 +21,7 @@ Aliases:
 
 Description: Main command. 
 
-Usage: `/lkmenu [help|logo|open <[menu](Create_a_menu)>|reload|version]`
+Usage: `/lkmenu [help|logo|open <`[menu](Create_a_menu)`>|reload|version]`
 
 Examples: 
 * `/lkmenu`
