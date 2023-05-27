@@ -1,7 +1,6 @@
-# Commands
 This is a manual of LKMenu commands!
 
-## `/openmenu`
+# `/openmenu`
 Aliases: 
 * `menu`
 * `lkmopen`
@@ -15,7 +14,7 @@ Examples:
 * `/menu mysecondmenu`
 * `/lkmopen mythirdmenu`
 
-## `/lkmenu`
+# `/lkmenu`
 Aliases: 
 * `lkm`
 
