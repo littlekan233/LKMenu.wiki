@@ -1,4 +1,4 @@
-# Welcome to the LKMenu wiki!
+Welcome to the LKMenu wiki!
 
 This is a very young chest menu plugin!
 
